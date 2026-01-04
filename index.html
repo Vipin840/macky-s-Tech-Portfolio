@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Macky's Tech - Building Smart Digital Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <!-- Set theme IMMEDIATELY before page renders to prevent flash -->
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        })();
+    </script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="#home" class="logo-link">
+                        <img src="images/cropped-image.png" alt="Macky's Tech Logo" class="logo-image">
+                    </a>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" type="button" onclick="toggleTheme()">
+                        <i class="fas fa-moon theme-icon"></i>
+                    </button>
+                    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="home-background">
+            <div class="gradient-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="home-content">
+                <h1 class="hero-heading">
+                    <span class="typing-text" id="typingText1" style="display: block; color: white; visibility: visible; opacity: 1;"></span>
+                    <span class="typing-text" id="typingText2" style="display: block; color: white; visibility: visible; opacity: 1;"></span>
+                </h1>
+                <p class="tagline fade-in-delay-2">
+                    Web | App | Software | Cloud Solutions | Cyber Security
+                </p>
+                <div class="cta-buttons fade-in-delay-3">
+                    <a href="#contact" class="btn btn-primary">Get a Quote</a>
+                    <a href="#projects" class="btn btn-secondary">View Projects</a>
+                </div>
+            </div>
+        </div>
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Us</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Welcome to Macky's Tech</h3>
+                    <p>
+                        At Macky’s Teck, we work with organizations to deliver software and IT solutions aligned with business needs.Our focus is on addressing real business challenges through thoughtfully designed technology solutions. We deliver capabilities across application development, cloud initiatives, automation, and enterprise technology support to help organizations navigate evolving digital requirements.
+
+Our team consists of experienced technologists and problem-oriented professionals who work in close coordination with clients to develop solutions aligned with their operational goals. Each engagement is approached with attention to efficiency, continuity, and long-term usability.
+
+Whether supporting cloud adoption, building software applications, implementing automation, or strengthening information security, Macky’s Teck works with organizations to establish IT environments that are adaptable, well-managed, and aligned with business priorities
+
+                    </p>
+                </div>
+                <div class="about-stats" id="aboutStats">
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="7">0+</div>
+                        <div class="stat-label">Years of Experience</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="500">0+</div>
+                        <div class="stat-label">Happy Clients</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="60">0+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="50">0+</div>
+                        <div class="stat-label">Team Members</div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-features">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=200&h=200&fit=crop" alt="Mission Icon" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-bullseye\'></i>';">
+                    </div>
+                    <h4>Our Mission</h4>
+                    <p>Macky's Teck consistently engineers production-grade software by applying disciplined engineering practices, clear architectural thinking, and responsible technical ownership.
+                        We operate with the belief that well-governed systems, built with intent and precision, create lasting business value.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=200&h=200&fit=crop" alt="Vision Icon" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-eye\'></i>';">
+                    </div>
+                    <h4>Our Vision</h4>
+                    <p>Macky's Teck consistently engineers production-grade software by applying disciplined engineering practices, clear architectural thinking, and responsible technical ownership.
+                        We operate with the belief that well-governed systems, built with intent and precision, create lasting business value.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=200&h=200&fit=crop" alt="Why Choose Us Icon" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-star\'></i>';">
+                    </div>
+                    <h4>Why Choose Us</h4>
+                    <p>With 100+ skilled professionals and 45-50 successful projects delivered, we combine proven expertise, innovative solutions, and dedicated support to deliver technology solutions that drive real business value and exceed expectations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive Technology Solutions for Your Business</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=200&h=200&fit=crop" alt="Web Development" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-laptop-code\'></i>';">
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Custom websites and web applications built with modern technologies. Responsive, fast, and SEO-optimized solutions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=200&h=200&fit=crop" alt="Mobile App Development" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-mobile-alt\'></i>';">
+                    </div>
+                    <h3>Mobile App Development</h3>
+                    <p>Native and cross-platform mobile applications for iOS and Android. User-friendly interfaces with exceptional performance.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=200&h=200&fit=crop" alt="UI/UX Design" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-paint-brush\'></i>';">
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Beautiful, intuitive designs that enhance user experience. User-centered design approach for maximum engagement and conversion.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=200&h=200&fit=crop" alt="Cyber Security" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-shield-alt\'></i>';">
+                    </div>
+                    <h3>Cyber Security</h3>
+                    <p>Protect your data and systems from cyber threats. We offer a range of services to keep your business secure.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=200&h=200&fit=crop" alt="AI & ML" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-code\'></i>';">
+                    </div>
+                    <h3>AI & ML</h3>
+                    <p>AI and Machine Learning solutions to automate your business processes and improve efficiency.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=200&h=200&fit=crop" alt="Data Analytics" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-chart-line\'></i>';">
+                    </div>
+                    <h3>Data Analytics</h3>
+                    <p>Transform your data into actionable insights. Advanced analytics, reporting, and business intelligence solutions to drive data-driven decisions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=200&h=200&fit=crop" alt="Digital Marketing" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-bullhorn\'></i>';">
+                    </div>
+                    <h3>Digital Marketing</h3>
+                    <p>Boost your online presence with comprehensive digital marketing strategies. SEO, social media marketing, content marketing, and PPC campaigns to grow your business.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=200&h=200&fit=crop" alt="Cloud & IT Solutions" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-cloud\'></i>';">
+                    </div>
+                    <h3>Cloud & IT Solutions</h3>
+                    <p>Cloud migration, infrastructure management, and IT consulting. Secure, scalable, and cost-effective solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Projects</h2>
+                <p class="section-subtitle">Showcasing Our Best Work</p>
+            </div>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="app">App</button>
+                <button class="filter-btn" data-filter="software">Software</button>
+            </div>
+            <div class="projects-grid" id="projectsGrid">
+                <div class="project-card scroll-fade-up" data-category="web">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=600&fit=crop" alt="E-Commerce Platform" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'font-size: 4rem;\'>🛒</span>';">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">WEB</span>
+                        <h3>E-Commerce Platform</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Stripe</span>
+                        </div>
+                        <p>A full-featured e-commerce platform with payment integration, user authentication, and admin dashboard.</p>
+                    </div>
+                </div>
+                <div class="project-card scroll-fade-up" data-category="app">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=600&fit=crop" alt="Fitness Tracker App" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'font-size: 4rem;\'>💪</span>';">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">APP</span>
+                        <h3>Fitness Tracker App</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Redux</span>
+                        </div>
+                        <p>Mobile app for tracking workouts, nutrition, and fitness goals with real-time synchronization.</p>
+                    </div>
+                </div>
+                <div class="project-card scroll-fade-up" data-category="software">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop" alt="CRM System" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'font-size: 4rem;\'>📊</span>';">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">SOFTWARE</span>
+                        <h3>CRM System</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">Redis</span>
+                        </div>
+                        <p>Comprehensive customer relationship management system with analytics and reporting features.</p>
+                    </div>
+                </div>
+                <div class="project-card scroll-fade-up" data-category="web">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=600&fit=crop" alt="Restaurant Website" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'font-size: 4rem;\'>🍽️</span>';">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">WEB</span>
+                        <h3>Restaurant Website</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">Sanity CMS</span>
+                        </div>
+                        <p>Modern restaurant website with online ordering, menu management, and reservation system.</p>
+                    </div>
+                </div>
+                <div class="project-card scroll-fade-up" data-category="app">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&h=600&fit=crop" alt="Social Media App" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'font-size: 4rem;\'>📱</span>';">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">APP</span>
+                        <h3>Social Media App</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Cloud Functions</span>
+                        </div>
+                        <p>Cross-platform social media application with real-time messaging and content sharing.</p>
+                    </div>
+                </div>
+                <div class="project-card scroll-fade-up" data-category="software">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?w=800&h=600&fit=crop" alt="Inventory Management" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'font-size: 4rem;\'>📦</span>';">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">SOFTWARE</span>
+                        <h3>Inventory Management</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                        <p>Enterprise inventory management system with barcode scanning and automated reporting.</p>
+                    </div>
+                </div>
+                <div class="project-card scroll-fade-up" data-category="web">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&h=600&fit=crop" alt="Portfolio Website" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'font-size: 4rem;\'>🎨</span>';">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">WEB</span>
+                        <h3>Portfolio Website</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">GSAP</span>
+                            <span class="tech-tag">Framer Motion</span>
+                        </div>
+                        <p>Creative portfolio website with smooth animations and interactive elements.</p>
+                    </div>
+                </div>
+                <div class="project-card scroll-fade-up" data-category="app">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&h=600&fit=crop" alt="Food Delivery App" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'font-size: 4rem;\'>🍕</span>';">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">APP</span>
+                        <h3>Food Delivery App</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                        <p>Food delivery mobile app with real-time tracking, multiple payment options, and order management.</p>
+                    </div>
+                </div>
+                <div class="project-card scroll-fade-up" data-category="software">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=600&fit=crop" alt="ERP Solution" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'font-size: 4rem;\'>🏢</span>';">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">SOFTWARE</span>
+                        <h3>ERP Solution</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">.NET</span>
+                            <span class="tech-tag">SQL Server</span>
+                            <span class="tech-tag">Azure</span>
+                        </div>
+                        <p>Enterprise resource planning solution for managing business operations and resources.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Contact us for any questions or inquiries</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-details">
+                            <h4>Email</h4>
+                            <p>info@mackystech.in
+                            </p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-details">
+                            <h4>Phone</h4>
+                            <p>+91 82359 10315
+                            </p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-details">
+                            <h4>Location</h4>
+                            <p>144C, 1st Floor, Novelty Life Style, Behind 1 India
+
+                                Mart Indrapuri Sector C, Bhopal, MP - 462022</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/mackystech" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="https://x.com/mackystech" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.linkedin.com/company/mackystech" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://www.instagram.com/mackystech" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@mackystech" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="mobile" name="mobile" placeholder="Your Mobile Number" pattern="[0-9]{10}" title="Please enter a valid 10-digit mobile number">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3667.5!2d77.4125!3d23.2599!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c42b5b5b5b5b5%3A0x5b5b5b5b5b5b5b5b!2sIndrapuri%20Sector%20C%2C%20Bhopal%2C%20Madhya%20Pradesh%20462022!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin" 
+                    width="100%" 
+                    height="400" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Macky's Tech Location - Bhopal, Indrapuri Sector C">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Macky's Tech</h3>
+                    <p>Building smart digital solutions for businesses worldwide. Innovation, quality, and excellence in every project.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Web Development</a></li>
+                        <li><a href="#services">Mobile Apps</a></li>
+                        <li><a href="#services">UI/UX Design</a></li>
+                        <li><a href="#services">Software Development</a></li>
+                        <li><a href="#services">Cloud Solutions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Macky's Tech. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Notification Popup -->
+    <div class="notification-popup" id="notificationPopup">
+        <div class="notification-content">
+            <div class="notification-icon" id="notificationIcon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3 id="notificationTitle">Success!</h3>
+            <p id="notificationMessage">Your message has been sent successfully.</p>
+            <button class="notification-close" id="notificationClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Simple, clean theme toggle function
+        function toggleTheme() {
+            const html = document.documentElement;
+            const currentTheme = html.getAttribute('data-theme') || 'light';
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            
+            // Set theme attribute (CSS will handle the rest)
+            html.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            
+            // Update button icon
+            updateThemeIcon(newTheme);
+        }
+        
+        // Update theme icon based on current theme
+        function updateThemeIcon(theme) {
+            const themeToggle = document.getElementById('themeToggle');
+            if (themeToggle) {
+                const themeIcon = themeToggle.querySelector('.theme-icon');
+                if (themeIcon) {
+                    themeIcon.className = 'theme-icon';
+                    if (theme === 'dark') {
+                        themeIcon.classList.add('fas', 'fa-sun');
+                    } else {
+                        themeIcon.classList.add('fas', 'fa-moon');
+                    }
+                }
+            }
+        }
+        
+        // Initialize theme icon on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            updateThemeIcon(savedTheme);
+        });
+        
+        // Make toggleTheme globally available
+        window.toggleTheme = toggleTheme;
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
